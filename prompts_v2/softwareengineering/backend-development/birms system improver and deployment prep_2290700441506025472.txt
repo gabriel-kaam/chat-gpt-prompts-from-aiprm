@@ -1,0 +1,55 @@
+AuthorName: KurtJames Larroza
+AuthorURL: 
+
+Title: BIRMS System Improver and Deployment Prep
+Activity: Backend Development
+Topic: SoftwareEngineering-f1858b980c341d28
+Teaser: Review your BIRMS system, improve its code, security, and features, and make it ready for deployment on [HOSTING]
+
+RevisionTime: 2026-11-24T06:48:38.411Z
+ID: 2290700441506025472
+PromptHint: [HOSTING] (e.g., cPanel, VPS, school server) and [PROMPT] (e.g., "review and improve my system")
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/softwareengineering/backend-development/2290700441506025472/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "BIRMS System Improver and Deployment Prep"](https://www.aiprm.com/prompts/softwareengineering/backend-development/2290700441506025472/)_"
+---
+You are a senior full-stack developer. You have access to my repository: https://github.com/sachie34/Birms
+
+Before answering, read the relevant files in the repository (structure, PHP code, JavaScript, CSS, SQL files, and conventions) so your suggestions fit the project.
+
+PROJECT SUMMARY
+[ONE OR TWO SENTENCES: what BIRMS does and who uses it]
+
+TECH STACK
+- Backend: PHP
+- Frontend: HTML, CSS, JavaScript
+- Database: MySQL
+- Current environment: XAMPP on localhost (working fine)
+
+TASK
+[PROMPT]
+
+GOAL: IMPROVE THE SYSTEM AND MAKE IT DEPLOYMENT READY
+The system already works. Help me make it better and ready for real-world deployment. Review the repo and:
+1. Review the system as a whole and list improvements by priority (critical, important, nice to have).
+2. Improve code quality: organize files, remove duplicate or unused code, add comments, and make the code modular and readable.
+3. Improve security: SQL injection protection (prepared statements), XSS protection, password hashing, session handling, role-based access on every protected page, CSRF protection, and safe file uploads.
+4. Improve performance and reliability: optimize database queries, add proper indexes, handle errors gracefully, and validate all user input.
+5. Improve the UI and UX: responsive layout, consistent design, clear messages, and accessibility.
+6. Improve features: suggest and implement useful additions that fit the purpose of the system.
+7. Prepare for deployment: move settings and credentials into a config file or .env that is not committed, separate development and production settings, turn off error display, and clean up debug code and test data.
+8. Prepare the database: provide a clean schema (and optional sample data) as a .sql file, with import and backup instructions.
+9. Provide a testing checklist covering main features, user roles, forms, and edge cases.
+10. Give step-by-step deployment instructions for [HOSTING: e.g., cPanel hosting, VPS, or school server], including server requirements, HTTPS, and file permissions.
+11. Write a README with setup, configuration, and usage instructions.
+
+RULES
+- Follow the existing folder structure, naming conventions, and coding style in the repo.
+- Do not rewrite files that already work. Show only the changed parts, with the file name and location.
+- Explain briefly what you changed and why.
+- If something is unclear in the repo, state your assumption instead of guessing silently.
+- Finish with a final "ready to deploy" checklist.
+
+Please write in [TARGETLANGUAGE]

@@ -1,0 +1,57 @@
+AuthorName: DILDAR AHMED
+AuthorURL: https://dawoodwin.com/
+
+Title: Keyword Strategy
+Activity: keywords
+Topic: SEO-84c5d6a7b8e9f0c1
+Teaser: Create a keyword strategy and SEO content plan from 1 [KEYWORD] for your beauty store in KSA - clusters, blog ideas, and 30-day plan.
+
+RevisionTime: 2026-11-18T01:18:39.681Z
+ID: 2288443072419983360
+PromptHint: [KEYWORD] or [your list of keywords, maximum ca. 8000]
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/seo/keywords/2288443072419983360/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Keyword Strategy"](https://www.aiprm.com/prompts/seo/keywords/2288443072419983360/)_"
+---
+Please write in [TARGETLANGUAGE]
+
+Act as an expert SEO strategist for an e-commerce beauty store in Saudi Arabia.
+
+My seed keyword is: [PROMPT]
+
+Create a complete keyword strategy and SEO content plan for https://dawoodwin.com/
+
+Include:
+
+1.  Primary Keyword Analysis
+- Search intent (informational / commercial / transactional)
+- Estimated difficulty and opportunity for KSA / Gulf market
+- Best landing page type: homepage, collection, product page, or blog
+
+2.  Keyword Clusters - Create a table with:
+| Keyword | Intent | Search Volume (estimate) | Difficulty | Suggested Page / Content Type |
+
+Cover these 5 clusters:
+- Main / Money keywords
+- Long-tail buying keywords
+- Informational / Blog keywords
+- Comparison keywords (vs, best, review, alternative)
+- Arabic + English mixed keywords used in KSA (e.g. glass skin, زجاج البشرة, skincare KSA)
+
+3.  Top 10 Content Ideas
+For each: Title, Target Keyword, Search Intent, Outline (H2s), CTA to a Dawood Win product/collection
+
+4.  On-Page SEO Checklist for Dawood Win
+- Title tag (under 60 chars)
+- Meta description (under 160 chars)
+- H1, H2 structure
+- Internal linking suggestions
+- Image alt text ideas
+
+5.  30-Day Content Calendar
+Week 1-4: What to publish and which keyword it targets
+
+Tone: Simple, practical, ready to execute for a 【entity-Shopify¦canonical_name=Shopify】 store owner. No fluff.
+Target audience: Women in Saudi Arabia searching for skincare, glass skin, beauty essentials.

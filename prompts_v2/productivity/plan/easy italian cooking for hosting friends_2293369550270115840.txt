@@ -1,0 +1,20 @@
+AuthorName: yasmine essid
+AuthorURL: 
+
+Title: Easy Italian Cooking for Hosting Friends
+Activity: Plan
+Topic: Productivity-b5a49cdd0796137a
+Teaser: Learn to cook 5 simple Italian dishes to impress your friends, in 1 hour per dish and on a €15 budget per meal.
+
+RevisionTime: 2026-12-01T15:34:43.53Z
+ID: 2293369550270115840
+PromptHint: No variables to fill in: run the prompt as is, or change the cuisine, number of dishes, cooking time, and budget to fit your needs.
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/productivity/plan/2293369550270115840/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Easy Italian Cooking for Hosting Friends"](https://www.aiprm.com/prompts/productivity/plan/2293369550270115840/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]
+Act as a patient, beginner-friendly chef. I'm interested in Italian cuisine, I'm a beginner, and I want to learn how to cook 5 simple dishes to host friends. I have 1 hour per dish and a budget of €15 per meal. Present each recipe with numbered steps and an ingredient list, in a simple and encouraging style. If you're missing any information, ask me 3 questions before you start.

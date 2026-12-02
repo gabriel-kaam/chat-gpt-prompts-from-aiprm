@@ -1,0 +1,28 @@
+AuthorName: Maha Bellaaj
+AuthorURL: 
+
+Title: Generator Maha
+Activity: Accounting
+Topic: Copywriting-00ea56f446414284
+Teaser: Generate a multiple-choice quiz about [TOPIC] for students.
+
+RevisionTime: 2026-11-29T21:27:13.309Z
+ID: 2292733483141550080
+PromptHint: Enter the course topic
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/copywriting/accounting/2292733483141550080/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Generator Maha"](https://www.aiprm.com/prompts/copywriting/accounting/2292733483141550080/)_"
+---
+Please write in [TARGETLANGUAGE]
+
+Generate a 10-question multiple-choice quiz about the following topic:
+
+[PROMPT]
+
+For each question:
+- Provide 4 answer choices.
+- Indicate the correct answer.
+- Explain the correct answer briefly.
+

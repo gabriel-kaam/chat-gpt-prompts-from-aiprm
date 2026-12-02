@@ -1,0 +1,31 @@
+AuthorName: yasmine hamdi
+AuthorURL: 
+
+Title: Quiz Generator AI
+Activity: Accounting
+Topic: Copywriting-00ea56f446414284
+Teaser: Challenge yourself with this interactive 20-question Artificial Intelligence quiz! Test your knowledge, explore essential AI concepts, and discover how much you really know about the world of AI.
+
+RevisionTime: 2026-11-30T15:29:04.509Z
+ID: 2293005740447236096
+PromptHint: explore Ai
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/copywriting/accounting/2293005740447236096/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Quiz Generator AI"](https://www.aiprm.com/prompts/copywriting/accounting/2293005740447236096/)_"
+---
+Act as an Artificial Intelligence expert and educational quiz creator.
+
+Using [TARGETLANGUAGE], create an interactive quiz of 20 questions about [PROMPT].
+
+The quiz must:
+- Be suitable for beginner-level students.
+- Include four multiple-choice answers per question.
+- Provide only one correct answer per question.
+- Cover fundamental AI concepts, Machine Learning, Deep Learning, and Generative AI.
+- Provide clear explanations for each correct answer.
+- Display the final score and an overall assessment.
+
+Use simple, clear, and educational language.
+

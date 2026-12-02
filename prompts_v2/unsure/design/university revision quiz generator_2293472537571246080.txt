@@ -1,0 +1,31 @@
+AuthorName: Maram Zahras
+AuthorURL: 
+
+Title: University Revision Quiz Generator.
+Activity: Design
+Topic: Unsure-f69c57b424376b23
+Teaser: Computer Networks – OSI Model
+
+RevisionTime: 2026-12-01T22:23:57.616Z
+ID: 2293472537571246080
+PromptHint: Generate a university-level quiz about the seven layers of the OSI model, their functions, protocols, and practical examples.
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/unsure/design/2293472537571246080/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "University Revision Quiz Generator."](https://www.aiprm.com/prompts/unsure/design/2293472537571246080/)_"
+---
+Agis comme un assistant pédagogique spécialisé dans l'enseignement universitaire.
+
+Crée un quiz de 10 questions à choix multiples sur le sujet suivant : [PROMPT].
+
+Pour chaque question :
+1. Propose quatre réponses possibles (A, B, C et D).
+2. Indique la bonne réponse.
+3. Fournis une explication simple pour aider l'étudiant à comprendre.
+
+Commence par des questions faciles, puis augmente progressivement le niveau de difficulté.
+
+Utilise un langage clair et adapté aux étudiants universitaires.
+
+Rédige tout le quiz en [TARGETLANGUAGE].

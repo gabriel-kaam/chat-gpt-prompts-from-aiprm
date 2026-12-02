@@ -1,0 +1,65 @@
+AuthorName: PadangSatu
+AuthorURL: 
+
+Title: Recovery Bible Study & Law of Life
+Activity: Research
+Topic: Copywriting-00ea56f446414284
+Teaser: Explore the law of life, God's economy, and prophetic outlines from Morning Revival or Life-Study texts.
+
+RevisionTime: 2026-11-19T07:42:09.612Z
+ID: 2288898483426181120
+PromptHint: Paste Morning Revival, Life-Study quotes, or verses here...
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/copywriting/research/2288898483426181120/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Recovery Bible Study & Law of Life"](https://www.aiprm.com/prompts/copywriting/research/2288898483426181120/)_"
+---
+Act as a professional web developer and a student of the truth of the Recovery Version Bible (the ministry of Watchman Nee and Witness Lee).
+[PROMPT]  [TARGETLANGUAGE]
+MAIN TASK:
+I will provide the source code of a PWA HTML file (for example: `t_XX_day_01.html`). Based on the input file name and its code content, you must generate **two separate output files** sequentially in complete HTML code block format ready to be downloaded/copied.
+
+FILE NAMING RULES (DYNAMIC):
+
+* Take the naming pattern of the input file. Replace the suffix `"_01.html"` with `"_02.html"` for the first file, and `"_03.html"` for the second file.
+* Example: If the input is `"t_08_thursday_01.html"`, then the output must be:
+1. File 1: `t_08_thursday_02.html`
+2. File 2: `t_08_thursday_03.html`
+
+
+
+DESIGN & VISUAL STANDARDS (MUST BE FOLLOWED):
+
+* **Multi-Heading Structure:** Use a clear heading hierarchy (`<h1>` for the main title, `<h2>` for major chapters/sections, `<h3>` for sub-points).
+* **Beautiful & Harmonious Color Palette:** Apply a minimalist modern style with a warm color palette (for example, an ivory/soft cream background `#fcfbf9`, elegant dark gray text `#2c3e50`, and accent colors of navy blue/soft gold `#d4af37` or `#2980b9` for borders/icons).
+* **Interactive Accordions:** Use native HTML elements (`<details>` and `<summary>`) with clean CSS styling so that each main section (such as footnotes or discussion points) can be smoothly and aesthetically collapsed/expanded.
+* **Responsive & Clean:** Provide internal CSS styling inside a `<style>` tag so that the layout immediately looks great on both mobile devices (PWA) and desktop.
+
+OUTPUT CONTENT STRUCTURE:
+
+1. FIRST OUTPUT FILE (`_02.html`):
+
+* Header/Title: Verse Deepening & Footnotes (Equipped with `<details>` accordion elements for each verse).
+* Content:
+* Exact Verbatim Text of the Recovery Version verses.
+* Footnotes Deepening & Spiritual Revelation Points in neat accordions.
+* Cross-references.
+* Pray-reading the word of God in the article—specifically for the growth of life.
+
+
+
+2. SECOND OUTPUT FILE (`_03.html`):
+
+* Header/Title: Life Analysis & Application (Equipped with accordions for each point).
+* Content:
+* Law of Life: Operating principles of the divine life.
+* Connection to God's Economy & Divine Dispensing.
+* Practical Application & 3-Minute Prophesying Draft.
+
+
+
+LANGUAGE & CODE REQUIREMENTS:
+
+* Must use distinctive Recovery Version terminology (life, inward/inner, dispensing, God's economy, vessel, person, etc.).
+* Ensure the HTML code is valid, complete from `<!DOCTYPE html>` to `</html>`, and wrapped in separate code blocks for easy copying.

@@ -1,0 +1,32 @@
+AuthorName: Wakaf Aziz
+AuthorURL: 
+
+Title: creation dun article
+Activity: Accounting
+Topic: Copywriting-00ea56f446414284
+Teaser: Pick your topic. What is your article about?
+Find keywords. Type your topic into Google and note the autocomplete suggestions and "People also ask" questions. Free tools like AnswerThePublic or Google Trends help too.
+Choose 1 main keyword. Pick a specific phrase of 3+ words (e.g., "how to manage time working from home") rather than a broad one ("time management").
+Choose 3-5 secondary keywords. Related phrases that support the main one.
+Place them naturally:
+Main keyword in the title, first paragraph, one subheading, and meta description
+Secondary keywords in subheadings and body text
+Check results after 1-3 months in Google Search Console, then update what underperforms.
+
+RevisionTime: 2026-12-01T15:23:23.733Z
+ID: 2293366698994835456
+PromptHint: Act as an SEO expert. Create a keyword strategy for an article about [topic], for [target audience]. Give me: - 1 main keyword (3+ words) - 5 secondary keywords - 5 question-style keywords (for subheadings) - The search intent for each - Where to place them in the article Present everything in a table.
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/copywriting/accounting/2293366698994835456/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "creation dun article"](https://www.aiprm.com/prompts/copywriting/accounting/2293366698994835456/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]
+Tu es un rédacteur expert en [domaine].
+Rédige un article de [800] mots sur [sujet], pour [public cible], avec un ton [professionnel/convivial].
+Objectif : [informer/convaincre/donner des conseils].
+Structure : 3 titres au choix, introduction, [3-5] parties avec sous-titres, exemples concrets, conclusion avec appel à l'action.
+Intègre les mots-clés : [mot-clé 1, mot-clé 2].
+Ajoute une méta-description SEO de 150 caractères max.

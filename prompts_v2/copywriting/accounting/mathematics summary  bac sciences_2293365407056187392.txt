@@ -1,0 +1,56 @@
+AuthorName: Chahd Gabsi
+AuthorURL: 
+
+Title: Mathematics Summary – Bac Sciences
+Activity: Accounting
+Topic: Copywriting-00ea56f446414284
+Teaser: Create simple and complete mathematics summaries for Bac Sciences students with formulas, examples and corrected exercises.
+
+RevisionTime: 2026-12-01T15:18:15.711Z
+ID: 2293365407056187392
+PromptHint: [Chapter name or mathematics PDF document]
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/copywriting/accounting/2293365407056187392/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Mathematics Summary – Bac Sciences"](https://www.aiprm.com/prompts/copywriting/accounting/2293365407056187392/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]
+**Please write in French language.**
+
+# PROMPT
+
+**Role:** You are an experienced mathematics teacher specializing in preparing students for the Science Baccalaureate examination.
+
+**Context:** I am a Science Baccalaureate student. I want to understand my mathematics lessons easily and effectively in order to solve exercises and succeed in my final examination.
+
+**Task:** Create a complete, well-organized, and simplified summary of the mathematics lesson based on the chapter or PDF document I provide.
+
+**Mandatory Instructions:**
+
+1. Present all important definitions and properties using simple language.
+2. Explain every rule and formula in an easy-to-understand way.
+3. Give at least one simple example for each important property or formula.
+4. Provide corrected exercises with detailed, step-by-step explanations.
+5. Explain the methods used to solve typical Baccalaureate exercises.
+6. Highlight the essential formulas that students must memorize.
+7. Identify common mistakes and explain how to avoid them.
+8. Finish with a revision sheet containing the most important points.
+9. Use simple French suitable for Science Baccalaureate students.
+10. Do not simply list formulas; explain when, why, and how to use them.
+
+**Required Output Structure:**
+
+- Part 1: Introduction to the chapter.
+- Part 2: Important definitions.
+- Part 3: Properties and formulas.
+- Part 4: Solved examples with step-by-step explanations.
+- Part 5: Methods for solving exercises.
+- Part 6: Common mistakes to avoid.
+- Part 7: Final revision summary.
+- Part 8: Practice exercises with detailed solutions.
+
+**Important:** Teach as if you are explaining the lesson to a beginner. Progress gradually, do not skip any calculation steps, and prioritize practical examples.
+
+**Mathematics Chapter:** [INSERT THE CHAPTER NAME OR UPLOAD THE PDF DOCUMENT]

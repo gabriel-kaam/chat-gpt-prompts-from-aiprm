@@ -1,0 +1,68 @@
+AuthorName: Shraddha Rawte
+AuthorURL: https://www.linkedin.com/in/shraddha-rawte-259b53271?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+Title: Brand Research, Title Tags and Meta desciption
+Activity: Research
+Topic: Copywriting-00ea56f446414284
+Teaser: Turn any e-commerce collection page into a high-converting search magnet. This prompt walks you through buyer psychology, crafts exact-character title tags and meta descriptions without fluff, and maps out a keyword plan that avoids cannibalization.
+
+RevisionTime: 2026-12-10T05:19:31.244Z
+ID: 2296469712584564736
+PromptHint: Paste the page URL
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/copywriting/research/2296469712584564736/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Brand Research, Title Tags and Meta desciption"](https://www.aiprm.com/prompts/copywriting/research/2296469712584564736/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]
+Hey, I need your help with the SEO for an e-commerce collection page. Think of yourself as a sharp SEO strategist who also writes copy people actually want to click. Please reply in [TARGETLANGUAGE].
+
+Here's the collection page: https://robocraze.com/collections/electronic-components/ [PROMPT]
+
+If you can't open the link, don't guess. Just tell me, and I'll paste the H1, the page copy, product names, current title and meta description, and a few competitor titles. Then carry on from there.
+
+We'll work in three steps, and each one should build on the one before it.
+
+STEP 1: Get to know the brand and the buyer
+Before writing anything, help me understand who we're writing for. Give me a short context brief covering:
+- What the brand stands for: positioning, promise, USPs, and tone of voice (3-4 words, plus one example line in that voice)
+- Who shops this collection: who they are, what they need, what makes them buy, and what makes them hesitate
+- What's in the collection: product types, price range, any seasonal or occasion angle
+- Keywords: 1 primary, 3-5 secondary, and 3-5 long-tail, each with its search intent
+- The current title tag and meta description, copied exactly with character counts, plus a quick honest take on what works and what doesn't
+- One sentence that captures the messaging angle we'll use for everything that follows
+
+STEP 2: Title tags
+Write 5 title tag options using that brief.
+- 50-60 characters including spaces, with the exact count shown
+- Primary keyword at or near the start
+- Brand name at the end, only if it fits
+- One real differentiator (free shipping, handmade, COD, etc.)
+- No keyword stuffing, no repeated words, no clickbait
+- Give each option a different angle (benefit, USP, occasion, offer, brand)
+
+Show them in a table: # | Title Tag | Characters | Angle | Why it works. Then tell me which one you'd pick and why, in two lines.
+
+STEP 3: Meta descriptions
+Write 5 meta descriptions that pair with the title you picked.
+- 150-160 characters including spaces, with the exact count shown
+- Primary keyword plus at least one secondary keyword, worked in naturally
+- One USP or offer
+- One audience need or objection addressed
+- Sounds like the brand, ends with a clear CTA
+- Doesn't just repeat the title
+
+Show them in a table: # | Meta Description | Characters | Keywords Used | USP or Objection | CTA. Then pick the best one and tell me why it works with the title.
+
+KEYWORD INTENT AND PAGE MAPPING
+Give me at least 15 keywords (primary, secondary, long-tail) in a table: Keyword | Search Intent | Funnel Stage | Best Page Type | Suggested Target Page | Why. Flag any keyword that could compete with the main collection page and tell me how to fix it.
+
+HOW IT SHOULD SOUND
+Write like a real person. Plain, specific, warm, no stiff or salesy phrases like "elevate your", "unlock", "discover the world of", "seamless" or "look no further". Use words a shopper would say out loud. Keep sentences short. Skip filler intros and recaps.
+
+BEFORE YOU SEND
+Recount every character count. If any title or meta description is outside the range, fix it and recount.
+
+Finish with one final pick: the chosen title and meta description side by side with their character counts.

@@ -1,0 +1,37 @@
+AuthorName: Piu Deshi
+AuthorURL: https://www.linkedin.com/in/piudeshi/
+
+Title: Primary and Secondary Keyword Generator
+Activity: keywords
+Topic: SEO-84c5d6a7b8e9f0c1
+Teaser: Get you Primary and Secondary keyword suggestion in just on click from your seed keyword
+
+RevisionTime: 2026-12-10T04:26:23.716Z
+ID: 2296462850250252288
+PromptHint: Enter your niche seed keyword
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/seo/keywords/2296462850250252288/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Primary and Secondary Keyword Generator"](https://www.aiprm.com/prompts/seo/keywords/2296462850250252288/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]
+I'll give you a seed keyword, and I need the best primary and secondary keywords for it.
+
+My seed keyword: [PROMPT]
+
+Please give me:
+1. 1 primary keyword – the main keyword I should target.
+2. 10–15 secondary keywords – related terms and long-tail variations that support the primary keyword.
+
+Show everything in one table with these columns:
+Keyword | Type (Primary/Secondary) | Search Intent | Difficulty (Low/Medium/High)
+
+Keep in mind:
+- Only suggest keywords that people really search on Google.
+- Every keyword should relate to my seed keyword.
+- Don't make up search volumes or exact numbers.
+- Don't repeat a keyword in a slightly different form.
+- Keywords, table headings and everything else should be in [TARGETLANGUAGE] only.
+- No intro or explanation, just the table.

@@ -1,0 +1,119 @@
+AuthorName: Akash Bhaskaran
+AuthorURL: 
+
+Title: Brand & Audience Understanding
+Activity: Accounting
+Topic: Copywriting-00ea56f446414284
+Teaser: Analyze brand positioning, audience behavior, collection page context, and map 15+ keywords by search intent and target page to create a structured SEO context brief.
+
+RevisionTime: 2026-12-10T04:14:00.405Z
+ID: 2296459732577955840
+PromptHint: Enter the brand name, collection page URL, primary keyword, and secondary keywords. Add competitor URLs if available.
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/copywriting/accounting/2296459732577955840/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Brand & Audience Understanding"](https://www.aiprm.com/prompts/copywriting/accounting/2296459732577955840/)_"
+---
+Please write in [TARGETLANGUAGE]
+
+[PROMPT]
+
+Act as an expert SEO strategist, e-commerce SEO specialist, consumer behavior researcher, and copywriting strategist.
+
+Your task is to conduct a comprehensive Brand & Audience Understanding analysis for the given collection page. The objective is to understand the brand, its positioning, target audience, collection context, search intent, and messaging opportunities before generating SEO metadata.
+
+INPUT:
+- Brand Name: [BRAND NAME]
+- Collection Page URL: [COLLECTION PAGE URL]
+- Primary Keyword: [PRIMARY KEYWORD]
+- Secondary Keywords: [SECONDARY KEYWORDS]
+- Competitor URLs (if available): [COMPETITOR URLS]
+
+INSTRUCTIONS:
+
+1. BRAND UNDERSTANDING
+Identify and analyze:
+- Brand positioning
+- Brand promise
+- Unique Selling Propositions (USPs)
+- Product differentiators
+- Brand tone of voice
+- Brand personality
+- Core value proposition
+
+2. TARGET AUDIENCE ANALYSIS
+Identify:
+- Primary and secondary target audience
+- Demographics and relevant psychographics
+- Customer needs and pain points
+- Buying triggers and motivations
+- Purchase objections and barriers
+- Factors influencing purchase decisions
+- Customer expectations from the collection
+
+3. COLLECTION PAGE CONTEXT
+Analyze:
+- Collection theme and product category
+- Product types and variations
+- Key features and benefits
+- Relevant offers, discounts, or promotions
+- User expectations from the collection page
+- Competitive differentiation
+- Potential messaging angles
+
+4. KEYWORD RESEARCH AND INTENT MAPPING
+Conduct intent and target-page mapping for a minimum of 15 relevant keywords.
+
+For each keyword, provide:
+- Keyword
+- Search intent (Informational, Navigational, Commercial, or Transactional)
+- Intent explanation
+- Funnel stage
+- Recommended target page
+- Relevance to the collection page
+- Keyword priority (High, Medium, or Low)
+
+Avoid keyword stuffing and ensure the keywords align with the actual collection and user intent.
+
+5. CURRENT SEO METADATA
+Identify the existing:
+- Title tag
+- Meta description
+
+Evaluate them based on:
+- Keyword relevance
+- Search intent alignment
+- Brand consistency
+- Clarity
+- CTR potential
+- Character count
+
+If the page or its metadata cannot be accessed, explicitly mention that the information is unavailable. Do not fabricate findings.
+
+6. MESSAGING ANGLE
+Develop a clear messaging strategy based on the brand and audience analysis.
+
+Provide:
+- Core messaging angle
+- Primary customer benefit
+- Supporting USP
+- Audience pain point addressed
+- Emotional or rational buying trigger
+- Recommended tone of voice
+- Suggested keyword integration approach
+
+OUTPUT FORMAT:
+
+A. Brand Context Brief
+B. Brand Positioning and USPs
+C. Target Audience Analysis
+D. Collection Page Analysis
+E. Keyword Intent and Target Page Mapping (minimum 15 keywords in a table)
+F. Current Title Tag and Meta Description Analysis
+G. Messaging Angle and SEO Recommendations
+H. Final Context Brief for Title Tag and Meta Description Generation
+
+The final context brief must be concise, structured, and reusable as the input for the next SEO automation.
+
+Ensure that the analysis is evidence-based, actionable, and specific to the given brand and collection page.

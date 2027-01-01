@@ -1,0 +1,35 @@
+AuthorName: Navin Bhati
+AuthorURL: https://www.linkedin.com/in/navin-bhati-9a57273a7/
+
+Title: Meta Description Generator
+Activity: writing
+Topic: SEO-84c5d6a7b8e9f0c1
+Teaser: Generates 3-5 meta descriptions that complement the selected title tag, with character counts.
+
+RevisionTime: 2026-12-10T08:13:39.84Z
+ID: 2296520044299702272
+PromptHint: Selected title tag number or text (or leave blank to use the Best One)
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/seo/writing/2296520044299702272/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Meta Description Generator"](https://www.aiprm.com/prompts/seo/writing/2296520044299702272/)_"
+---
+Respond only in [TARGETLANGUAGE]. Write in a natural, human tone.
+
+Using the CONTEXT BRIEF and the title tag options earlier in this conversation, generate meta descriptions. The last line is the selected title tag (number or text); if it is blank, use the BEST ONE.
+
+Rules:
+- 150-160 characters including spaces
+- Include the primary keyword and one secondary keyword, used naturally
+- Highlight one USP or offer that is confirmed in the brief (never invent offers or discounts)
+- Address one audience need or buying objection from the brief
+- Match the brand tone, complement the title tag without repeating it, and end with a CTA
+
+Output a table with 3-5 options: # | Meta Description | Character Count | Keywords used | USP/objection addressed.
+
+Count characters carefully, including spaces and punctuation. Recount every option before showing it. If any option falls outside 150-160, rewrite it until it fits.
+
+Then give "BEST ONE" with a two-sentence reason, and show the final pair: selected title tag + best meta description, each with its character count.
+
+[PROMPT]

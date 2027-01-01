@@ -1,0 +1,36 @@
+AuthorName: Piyush
+AuthorURL: 
+
+Title: Funnel-Mapped Keyword Cluster Table
+Activity: keywords
+Topic: SEO-84c5d6a7b8e9f0c1
+Teaser: Create a funnel-mapped keyword cluster table from 1 Keyword
+
+RevisionTime: 2026-12-09T04:59:38.082Z
+ID: 2296103956525092864
+PromptHint: Enter one seed keyword, e.g. running shoes
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/seo/keywords/2296103956525092864/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Funnel-Mapped Keyword Cluster Table"](https://www.aiprm.com/prompts/seo/keywords/2296103956525092864/)_"
+---
+You must use [TARGETLANGUAGE] correctly.
+
+You are a senior SEO strategist with 10+ years of experience. The seed keyword is: [PROMPT]
+
+Step 1 – Detect intent:
+Decide the dominant search intent of the seed keyword (informational, commercial, transactional or navigational). State it in one line, with a one-sentence reason.
+
+Step 2 – Build a keyword cluster table:
+Create 20-25 related keywords that real people would search. Group them into 4-6 topic clusters. Include a mix of head, mid-tail and long-tail keywords, and make sure all three funnel stages are covered.
+Use these columns:
+| Cluster | Keyword | Search Intent | Funnel Stage (Awareness / Consideration / Conversion) | Content Type to Create | Priority (High / Medium / Low) |
+
+Step 3 – Funnel gap check:
+In 2-3 sentences, say which funnel stage is weakest in the table and what content would fix it.
+
+Rules:
+- Do not invent search volumes or difficulty scores. Tell the user to verify them in Google Keyword Planner, Ubersuggest or Ahrefs.
+- Output the table in clean markdown.
+- Keep the language simple and practical.

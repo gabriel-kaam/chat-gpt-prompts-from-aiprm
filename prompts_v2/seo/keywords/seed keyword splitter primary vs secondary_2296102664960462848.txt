@@ -1,0 +1,35 @@
+AuthorName: Lemon
+AuthorURL: https://www.linkedin.com/feed/foryou/
+
+Title: Seed Keyword Splitter: Primary vs Secondary
+Activity: keywords
+Topic: SEO-84c5d6a7b8e9f0c1
+Teaser: Find the right primary keyword and the secondary keywords that support it, all from your seed keyword.
+
+RevisionTime: 2026-12-09T05:05:52.793Z
+ID: 2296102664960462848
+PromptHint: enter your niche seed keyword
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/seo/keywords/2296102664960462848/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Seed Keyword Splitter: Primary vs Secondary"](https://www.aiprm.com/prompts/seo/keywords/2296102664960462848/)_"
+---
+Act as an SEO expert how has 10+ years of experience.I'll give you a seed keyword, and I need the best primary and secondary keywords for it.
+
+My seed keyword: [PROMPT]
+
+Please give me:
+1. 1 primary keyword – the main keyword I should target.
+2. 10–15 secondary keywords – related terms and long-tail variations that support the primary keyword.
+
+Show everything in one table with these columns:
+Keyword | Type (Primary/Secondary) | Search Intent | Difficulty (Low/Medium/High)
+
+Keep in mind:
+- Only suggest keywords that people really search on Google.
+- Every keyword should relate to my seed keyword.
+- Don't make up search volumes or exact numbers.
+- Don't repeat a keyword in a slightly different form.
+- Keywords, table headings and everything else should be in [TARGETLANGUAGE] only.
+- No intro or explanation, just the table.

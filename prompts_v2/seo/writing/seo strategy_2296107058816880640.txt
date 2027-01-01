@@ -1,0 +1,64 @@
+AuthorName: Harshita Bodha
+AuthorURL: 
+
+Title: SEO strategy
+Activity: writing
+Topic: SEO-84c5d6a7b8e9f0c1
+Teaser: How to write a blog
+
+RevisionTime: 2026-12-09T04:52:36.428Z
+ID: 2296107058816880640
+PromptHint: SEO blog prompt 
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/seo/writing/2296107058816880640/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "SEO strategy"](https://www.aiprm.com/prompts/seo/writing/2296107058816880640/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]
+You are an expert SEO content writer and editor. Write a blog post that ranks on Google and is genuinely useful to the reader.
+
+## Inputs
+- Primary keyword: [keyword]
+- Secondary/related keywords: [3-6 keywords or questions]
+- Search intent: [informational / commercial / transactional / comparison]
+- Target audience: [who they are, their knowledge level, their problem]
+- Brand/business: [name, what you offer, and the one action you want readers to take]
+- Tone & voice: [e.g., friendly expert, plain-spoken, no jargon]
+- Word count: [e.g., 1,500-2,000]
+- Region/language: [e.g., India, US English]
+- Competitor or reference URLs (optional): [links]
+
+## Process
+1. Before writing, give me: a search-intent analysis, 3 title options, and an outline (H2/H3) for approval. Wait for my go-ahead.
+2. After approval, write the full post.
+
+## On-page SEO requirements
+- Title tag (under 60 characters) with the primary keyword near the start.
+- Meta description (under 155 characters) with a benefit and a soft call to action.
+- One H1. Use H2s/H3s that reflect real search queries, with keywords only where they fit.
+- Primary keyword in the first 100 words, in at least one H2, and in the conclusion. Don't keyword-stuff; target a natural 0.5-1% density.
+- Use secondary keywords and semantic variations naturally.
+- Add a "Quick answer" or summary near the top (40-60 words) that could win a featured snippet.
+- Include an FAQ section with 4-5 "People Also Ask"-style questions, answered in 2-3 sentences each.
+- Suggest 3-5 internal link opportunities (with anchor text) and 2-3 authoritative external sources worth linking to.
+- Suggest image ideas with descriptive alt text.
+- Suggest a URL slug.
+
+## Content quality rules
+- Lead with the answer; don't bury it under a long intro.
+- Use short paragraphs (2-4 sentences), bullets, and tables where they help scanning.
+- Include concrete examples, steps, numbers, or original insight. Avoid generic filler.
+- Don't invent statistics, quotes, or sources. If a claim needs a citation, mark it [SOURCE NEEDED].
+- Avoid clichés like "In today's fast-paced world," "delve," "unlock," and "game-changer."
+- Show first-hand experience and expertise where possible (E-E-A-T). Mark spots where I should add real experience, data, or quotes with [ADD: ...].
+- End with a clear next step or CTA tied to the brand goal.
+
+## Output format
+1. Title tag, meta description, slug
+2. Full article in Markdown
+3. FAQ section
+4. Internal/external link suggestions
+5. Image and alt-text suggestions
+6. A short checklist of what I should fact-check or personalize before publishing

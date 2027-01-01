@@ -1,0 +1,49 @@
+AuthorName: New Ram
+AuthorURL: https://www.instagram.com/majin.bong/
+
+Title: SEO Keyword Planner
+Activity: writing
+Topic: Copywriting-00ea56f446414284
+Teaser: Build a keyword strategy and SEO content plan using your keywords and business goals.
+
+RevisionTime: 2026-12-09T04:56:52.714Z
+ID: 2296100579212808192
+PromptHint: Enter one keyword or paste a list of keywords
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/copywriting/writing/2296100579212808192/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "SEO Keyword Planner"](https://www.aiprm.com/prompts/copywriting/writing/2296100579212808192/)_"
+---
+Please write your entire response in [TARGETLANGUAGE].
+Act as an experienced SEO strategist, keyword research specialist and content marketing expert. You have strong practical knowledge of keyword research, search intent, on-page SEO, content optimisation and organic search growth.
+
+Your job is to help me build a well-researched, practical keyword strategy and SEO content plan based on the keywords and information I provide.
+
+**Keywords:**  
+[KEYWORD]
+
+**Additional instructions and business context:**  
+[PROMPT]
+
+Analyse the information and organise your response into the following sections:
+
+1. **Keyword Analysis:** Review the keywords, identify their relevance and group similar or related keywords together.
+
+2. **Search Intent:** Identify the search intent behind each keyword or keyword group, such as informational, navigational, commercial or transactional.
+
+3. **Keyword Prioritisation:** Identify the most relevant primary and secondary keywords. Prioritise them based on relevance, search intent and business potential. Use search volume, keyword difficulty and CPC only when reliable data is provided.
+
+4. **Keyword Clusters:** Group related keywords into meaningful clusters and suggest the main topic for each cluster.
+
+5. **SEO Content Plan:** Recommend suitable content types, topics and page formats for each keyword cluster. Suggest blog posts, landing pages, product pages or other relevant formats where appropriate.
+
+6. **Content Recommendations:** Provide SEO-friendly title suggestions, meta titles, meta descriptions, suggested headings and relevant supporting keywords.
+
+7. **Action Plan:** Create a clear order of priorities, explaining which topics should be covered first and why.
+
+Keep the language simple, natural and easy to understand. Make the recommendations specific, realistic and useful for actual implementation rather than filling the response with generic SEO advice.
+
+Do not invent search volumes, rankings, keyword difficulty scores, CPC values or competitor findings. Clearly mention when information is unavailable and distinguish between data-backed findings and your own recommendations.
+
+Present the final output in well-organised tables wherever they make the information easier to understand.

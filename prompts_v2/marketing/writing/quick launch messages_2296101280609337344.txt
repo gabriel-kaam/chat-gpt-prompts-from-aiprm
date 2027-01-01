@@ -1,0 +1,24 @@
+AuthorName: Prajakta gaikwad
+AuthorURL: https://www.linkedin.com/in/prajakta-gaikwad-53649b373
+
+Title: Quick Launch Messages
+Activity: writing
+Topic: Marketing-cc647f5cf02ffd02
+Teaser: Most AI marketing copy sounds fake and full of buzzwords. One simple change to how you set up your prompt fixes that in seconds."
+
+RevisionTime: 2026-12-09T04:53:02.455Z
+ID: 2296101280609337344
+PromptHint: A fitness app for busy working professionals
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/marketing/writing/2296101280609337344/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Quick Launch Messages"](https://www.aiprm.com/prompts/marketing/writing/2296101280609337344/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]Role: Act as a practical marketing strategist.
+Task: Write three short launch messages for a new fitness app.
+Context: Target audience is busy working professionals; keep it motivating without sounding salesy.
+Rules & Tone: Friendly, direct, and grounded; avoid buzzwords.
+Output Format: Numbered list with a bold headline for each option.
+

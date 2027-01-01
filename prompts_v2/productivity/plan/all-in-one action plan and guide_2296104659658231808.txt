@@ -1,0 +1,26 @@
+AuthorName: Sudiksha Vangule
+AuthorURL: https://www.linkedin.com/in/sudikshavangule/
+
+Title: All-in-One Action Plan & Guide
+Activity: Plan
+Topic: Productivity-b5a49cdd0796137a
+Teaser: Turn any topic into a structured, step-by-step action plan
+
+RevisionTime: 2026-12-09T04:52:04.332Z
+ID: 2296104659658231808
+PromptHint: Enter any topic, goal, or question
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/productivity/plan/2296104659658231808/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "All-in-One Action Plan & Guide"](https://www.aiprm.com/prompts/productivity/plan/2296104659658231808/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]
+Act as an expert strategist and educator. Based on the topic or requests below, provide a clear, well-structured response'
+Include:
+1) A brief, engaging overview
+2) 5 actionable steps, tips, or key ideas with short explanations
+3) Commonly mistakes to avoid
+5) A quick summary checklist
+Use clear headings and bullet points

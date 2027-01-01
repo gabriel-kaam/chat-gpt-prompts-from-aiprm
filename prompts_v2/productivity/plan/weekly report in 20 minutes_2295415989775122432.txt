@@ -1,0 +1,21 @@
+AuthorName: bailey3039
+AuthorURL: https://muse.ai/join
+
+Title: Weekly Report in 20 Minutes
+Activity: Plan
+Topic: Productivity-b5a49cdd0796137a
+Teaser: Made with Muse. Turn scattered work notes into a checked list first, then a 300-word weekly report. Try Muse: https://muse.ai/join
+
+RevisionTime: 2026-12-07T07:06:32.729Z
+ID: 2295415989775122432
+PromptHint: [Your scattered work notes from this week]
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/productivity/plan/2295415989775122432/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Weekly Report in 20 Minutes"](https://www.aiprm.com/prompts/productivity/plan/2295415989775122432/)_"
+---
+Please write all output in [TARGETLANGUAGE]. Here are my scattered work notes from this week: [PROMPT]
+First, sort them into three groups — Done, In Progress, and Blocked. Don't add anything I didn't write. Don't invent numbers or results. Give me the sorted list to check before you write anything.
+After you check the list: Now write the weekly report from the checked list: 1) Done — 3 to 5 items, one sentence each, result first, then what I did; 2) In Progress — 2 items, with the next step and a date; 3) Blocked — 1 item, and who I need help from. Plain tone. About 300 words.
+Tip: read every line and delete anything that isn't something you actually did. Only give it this week's raw notes — never last week's report as a template, it carries last week's project names into this week.

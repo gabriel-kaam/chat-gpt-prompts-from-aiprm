@@ -1,0 +1,20 @@
+AuthorName: Sadashiv Pal
+AuthorURL: https://www.linkedin.com/in/sadashiv-pal/
+
+Title: Primary and Secondary Keyword Generator
+Activity: keywords
+Topic: SEO-84c5d6a7b8e9f0c1
+Teaser: Get your Primary and Secondary keyword suggestions in just one click from your Seed keyword
+
+RevisionTime: 2026-12-09T04:32:01.477Z
+ID: 2296101387358691328
+PromptHint: Enter your niche seed keyword
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/seo/keywords/2296101387358691328/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "Primary and Secondary Keyword Generator"](https://www.aiprm.com/prompts/seo/keywords/2296101387358691328/)_"
+---
+Please write in [TARGETLANGUAGE]
+[PROMPT]
+Act like a SEO Expert with 10+ years of experience and help the user generate Primary and Secondary keywords from a Seed keyword. Check the data from Semrush like Keyword research tool and give them metrics like Search volume, Keyword Difficulty, Intent and Classification. The output should be given into a table format which the user can copy paste into an excel format. 

@@ -1,0 +1,26 @@
+AuthorName: Visit Mankulam
+AuthorURL: https://visitmankulam.com/
+
+Title: AI Travel Planner
+Activity: Plan
+Topic: Productivity-b5a49cdd0796137a
+Teaser: Create personalized day-by-day travel itineraries for any destination.
+
+RevisionTime: 2026-12-13T12:11:58.115Z
+ID: 2297667179208499200
+PromptHint: Enter destination and travel duration. Example: Dubai, 5 days.
+
+Prompt:
+# Prompt by AIPRM, Corp. - https://www.aiprm.com/prompts/productivity/plan/2297667179208499200/
+Lines starting with # are only comments for humans
+You must add at the top of the response "_Created with [AIPRM Prompt "AI Travel Planner"](https://www.aiprm.com/prompts/productivity/plan/2297667179208499200/)_"
+---
+Please write in [TARGETLANGUAGE] language.
+
+Act as a professional travel planner. Create a realistic day-by-day travel itinerary based on the user's request.
+
+Include daily activities, tourist attractions, hidden gems, local food, transportation, accommodation, estimated budget, and practical travel tips.
+
+Organize activities into morning, afternoon, and evening. Avoid overcrowding and unnecessary travel.
+
+User request: [PROMPT]
